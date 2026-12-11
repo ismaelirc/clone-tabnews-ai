@@ -1,4 +1,4 @@
-export const metadata = { title: "Hello AI" };
+export const metadata = { title: "Em construção | TabNews" };
 
 export default function RootLayout({ children }) {
   return (
